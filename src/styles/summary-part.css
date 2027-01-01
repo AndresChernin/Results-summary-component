@@ -1,0 +1,113 @@
+.summary-part{
+  
+  width:100%;
+  padding:var(--universal-padding);
+  padding-bottom: var(--summary-section-gap-padding-bottom);
+  
+  box-sizing: border-box;
+  display:flex;
+  justify-content: center;
+  align-items: center;
+}
+.summary-part-inner-container{
+ 
+  width:100%;
+  box-sizing: border-box; 
+  display:flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap:20px;
+}
+.continue-button{
+  border:none;
+  width:100%;
+  box-sizing: border-box;
+  border-top-left-radius: 25px;
+  border-bottom-left-radius: 25px;
+  border-top-right-radius: 25px;
+  border-bottom-right-radius: 25px;
+  padding-top:15px;
+  padding-bottom:15px;
+   font-weight:700;
+    color:var(--h1-white-color);
+    font-size: var(--size-of-h1);
+
+  background-color: var(--almost-black-color);
+  display:flex;
+  justify-content: center;
+  align-items: center;
+   cursor:pointer;
+}
+.continue-button:hover{
+  background-color: var(--score-max-color);
+}
+.summary-component{
+  
+  width:100%;
+  box-sizing: border-box;
+  border-radius: 15px;
+  padding:15px;
+  display:flex;
+  justify-content: center;
+  align-items: center;
+}
+.summary-component-inner-container{
+  width:100%;
+  box-sizing: border-box;
+  display:flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.summary-component-inner-container div{
+  
+  display:flex;
+}
+.score-text{
+  color:var(--almost-black-color);
+  font-weight:800;
+  font-size:18px;
+}
+.score-max-text{
+   color:var(--score-max-color);
+  font-weight:800;
+  font-size:18px;
+}
+.summary-component-left-part{
+  gap:10px;
+}
+.summary-category{
+ font-size: var(--size-of-p); 
+ font-weight: 800;
+}
+.reaction-text{
+  color:var(--reaction-text-color);
+}
+.reaction-bg{
+  background-color: var(--reaction-bg-color);
+}
+.memory-text{
+ color:var(--memory-text-color);
+}
+.memory-bg{
+  background-color: var(--memory-bg-color);
+}
+.verbal-text{
+  color:var(--verbal-text-color);
+}
+.verbal-bg{
+  background-color: var(--verbal-bg-color);
+
+}
+.visual-text{
+  color:var(--visual-text-color);
+}
+.visual-bg{
+  background-color: var(--visual-bg-color);
+
+}
+@media(min-width:756px){
+  .summary-part{
+    padding:var(--universal-padding);
+  }
+}
