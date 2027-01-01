@@ -1,7 +1,7 @@
 function SummaryComponent({summaryIcon, summaryCategory, summaryScore}){
      const category = summaryCategory.toLowerCase();
     return(
-        <section className={`summary-component ${category}-bg`}>
+        <div className={`summary-component ${category}-bg`}>
             <div className={`summary-component-inner-container`}>
                 <div className="summary-component-left-part">
                   <img src={summaryIcon} alt="" className="summary-image"/>
@@ -17,6 +17,6 @@ function SummaryComponent({summaryIcon, summaryCategory, summaryScore}){
                 </div>
 
             </div>
-        </section>
+        </div>
     )
 }
