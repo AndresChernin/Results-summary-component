@@ -1,0 +1,119 @@
+
+:root{
+    /*-----------colors ----------------*/
+          
+          --body-bg-color: hsl(221, 100%, 96%) ;
+          --card-bg-color:hsl(0, 0%, 100%);
+          --result-bg-color-end:rgb(59, 8, 199);
+          --result-bg-color-start:hsl(252, 67%, 61%);
+          --result-container-color:rgb(59, 8, 199);
+          --almost-black-color:rgb(58, 58, 88);
+          --h1-white-color:hsl(221, 100%, 96%);
+          --p-blue-color:hsl(241, 56%, 82%);
+          --score-max-color:hsl(224, 6%, 54%);
+
+          --reaction-text-color: hsl(0, 100%, 67%);
+--reaction-bg-color: hsl(0, 100%, 97%);
+
+--memory-text-color: hsl(39, 100%, 56%);
+--memory-bg-color: hsl(39, 100%, 96%);
+
+--verbal-text-color: hsl(166, 100%, 37%);
+--verbal-bg-color: hsl(166, 100%, 97%);
+
+--visual-text-color: hsl(234, 85%, 45%);
+--visual-bg-color: hsl(234, 85%, 97%);
+
+    /*-------------padding-and-gap-----------*/
+    --universal-padding:40px;
+    --padding-result:20px;
+    --gap-result:10px;
+    --summary-section-gap-padding-bottom:20px;
+   
+   
+    /*-----------sizes--------------------*/
+    --size-of-p:16px;
+    --size-of-h1:18px;
+    --size-of-h3:24px;
+}
+html{
+    min-height: 100vh;
+    
+}
+body{
+    margin:0;
+    padding:0;
+    min-height: 100vh;
+    background-color: var(--body-bg-color);  
+    
+    height:auto;
+    
+    
+    display:flex;
+    flex-direction: column;
+    
+    justify-content: center;
+    align-items: center;
+    font-family: "Hanken Grotesk", sans-serif;
+   
+    padding-bottom: 30px;
+     
+}
+
+
+#root{
+    
+    min-height:100vh;
+    
+    margin:0;
+    padding:0;
+    width:100%;
+    display:flex;
+    justify-content: center;
+    align-items: start;
+    
+    
+}
+.main-container{
+   
+    width:min(650px,100vw);
+    height:auto;
+     position:relative;
+     border-radius: 20px;
+    box-sizing: border-box;
+    background-color: var(--card-bg-color);
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+      
+}
+h1,h2,h3,h4,p{
+    padding:0;
+    margin:0;
+}
+h2{
+    color:var(--h1-white-color);
+    font-weight: 800;
+    font-size: 55px;
+}
+h3{
+    font-weight: 700;
+    font-size: var(--size-of-h3);
+    color:var(--h1-white-color);
+}
+
+h4{
+    font-weight:800;
+    color:var(--almost-black-color);
+    font-size: var(--size-of-h1);
+}
+@media(min-width:768px){
+    .main-container{
+        flex-direction: row;
+        align-items: stretch;
+    }
+    #root{
+        align-items: center;
+    }
+}

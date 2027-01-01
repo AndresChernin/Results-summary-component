@@ -1,0 +1,22 @@
+function SummaryPart({summaryData}){
+    return(
+        <section className="summary-part">
+            <div className="summary-part-inner-container">
+                <h4>Summary</h4>
+
+                  {summaryData.map((item) => (
+                    <SummaryComponent
+                        key={item.category}
+                        summaryIcon={item.icon}
+                        summaryCategory={item.category}
+                        summaryScore={item.score}
+                    />
+                ))}
+
+                <button className="continue-button">
+                    Continue
+                </button> 
+            </div>
+        </section>
+    )
+}
