@@ -39,17 +39,28 @@
        {
        const [summaryData, setSummaryData] = React.useState([]);
 
+        const [error, setError] = React.useState(null);
+
     React.useEffect(() => {
         fetch("./data.json")
-            .then(response => response.json())
+            .then(response => {
+                if (!response.ok) {
+                    throw new Error(`HTTP error: ${response.status}`);
+                }
+
+                return response.json();
+            })
             .then(data => setSummaryData(data))
-            .catch(error => console.error(error));
+            .catch(error => {
+                console.error(error);
+                setError("Unable to load summary data.");
+            });
     }, []);
      return(
            <main className={`main-container`}>
              
              <ResultPart /> 
-             <SummaryPart summaryData={summaryData}/>      
+             <SummaryPart summaryData={summaryData} error={error}/>      
            </main>
            
            ) 
