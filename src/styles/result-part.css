@@ -56,11 +56,21 @@
     justify-content: center;
     align-items:center;
 }
+.average-score{
+    color:var(--h1-white-color);
+    font-weight: 800;
+    font-size: 55px;
+}
 .max-score{
     
    color:var(--result-bg-color-start);
     font-weight: 700;
     font-size:var(--size-of-h1); 
+}
+.great-text{
+    font-weight: 700;
+    font-size: var(--size-of-h3);
+    color:var(--h1-white-color);
 }
 @media(min-width:768px){
   .result-part{
