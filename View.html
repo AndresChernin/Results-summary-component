@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en" >
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Results Summary Component</title>
+
+     <link rel="stylesheet" href="./src/styles/main-container.css">
+     <link rel="stylesheet" href="./src/styles/result-part.css">
+    <link rel="stylesheet" href="./src/styles/summary-part.css">
+   <link
+    href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;700;800&display=swap"
+    rel="stylesheet"
+>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+
+    
+  </head>
+  <body>
+    
+    <div id="root"></div>
+    
+    <script src="https://unpkg.com/supersimpledev/react.js"></script>
+    <script src="https://unpkg.com/supersimpledev/react-dom.js"></script>
+
+    <script src="https://unpkg.com/supersimpledev/babel.js"></script>
+    <script src="src/components/ResultPart.jsx" type="text/babel"></script> 
+   <script src="src/components/SummaryPart.jsx" type="text/babel"></script> 
+   <script src="src/components/SummaryComponent.jsx" type="text/babel"></script> 
+   
+
+    <script type="text/babel">
+      
+
+
+       function App()
+       {
+       const [summaryData, setSummaryData] = React.useState([]);
+
+    React.useEffect(() => {
+        fetch("./data.json")
+            .then(response => response.json())
+            .then(data => setSummaryData(data))
+            .catch(error => console.error(error));
+    }, []);
+     return(
+           <main className={`main-container`}>
+             
+             <ResultPart /> 
+             <SummaryPart summaryData={summaryData}/>      
+           </main>
+           
+           ) 
+  
+         
+         
+       }
+      const container = document.querySelector('#root');
+      ReactDOM.createRoot(container).render(<App />);
+    </script>
+  </body>
+</html>
