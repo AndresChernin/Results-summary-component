@@ -108,6 +108,11 @@ h4{
     color:var(--almost-black-color);
     font-size: var(--size-of-h1);
 }
+.error-message {
+    color: var(--reaction-text-color);
+    font-size: var(--size-of-p);
+    text-align: center;
+}
 @media(min-width:768px){
     .main-container{
         flex-direction: row;
