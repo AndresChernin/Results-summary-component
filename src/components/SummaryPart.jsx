@@ -2,7 +2,7 @@ function SummaryPart({summaryData, error}){
     return(
         <section className="summary-part">
             <div className="summary-part-inner-container">
-                <h4>Summary</h4>
+                <h2>Summary</h2>
 
                    {error ? (
                     <p className="error-message" role="alert">
