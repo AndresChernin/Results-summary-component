@@ -1,4 +1,4 @@
-function ResultPart({}){
+function ResultPart(){
     return(
         <section className="result-part">
             <div className="result-part-inner-container">

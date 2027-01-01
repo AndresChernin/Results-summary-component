@@ -4,7 +4,7 @@ function SummaryComponent({summaryIcon, summaryCategory, summaryScore}){
         <section className={`summary-component ${category}-bg`}>
             <div className={`summary-component-inner-container`}>
                 <div className="summary-component-left-part">
-                  <img src={summaryIcon}  className="summary-image"/>
+                  <img src={summaryIcon} alt="" className="summary-image"/>
                    <p className={`summary-category ${category}-text`}>
                         {summaryCategory}
                     </p>
